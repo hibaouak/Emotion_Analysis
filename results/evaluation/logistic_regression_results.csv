@@ -1,0 +1,2 @@
+Model,Accuracy,Precision,Recall,F1-score,Training Time
+Logistic Regression,0.865,0.8700579935717597,0.7760475909742451,0.812792445551432,1.6339902877807617

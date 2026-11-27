@@ -1,0 +1,132 @@
+
+/* Fond principal */
+.stApp {
+    background: #0B1120;
+    color: #F1F5F9;
+}
+
+/* Barre latérale */
+[data-testid="stSidebar"] {
+    background: #111B2E;
+    border-right: 1px solid #26354D;
+}
+
+[data-testid="stHeader"] {
+    background: #0B1120;
+}
+
+/* Titres */
+h1, h2, h3 {
+    color: #F1F5F9 !important;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* Zone principale */
+.block-container {
+    max-width: 1200px;
+    padding-top: 2.5rem;
+}
+
+/* Cartes de statistiques */
+[data-testid="stMetric"] {
+    background: #172236;
+    border: 1px solid #293850;
+    padding: 22px;
+    border-radius: 16px;
+}
+
+[data-testid="stMetricValue"] {
+    color: #A99BF5 !important;
+}
+
+/* Zone de saisie */
+.stTextArea textarea {
+    background: #172236 !important;
+    color: #F1F5F9 !important;
+    border: 1px solid #34445C;
+    border-radius: 12px;
+    font-size: 16px;
+    padding: 15px;
+}
+
+/* Boutons */
+.stButton > button,
+.stDownloadButton > button {
+    background: linear-gradient(135deg, #7965D5, #6246C8);
+    color: white !important;
+    border: none;
+    border-radius: 10px;
+    padding: 12px 24px;
+    font-weight: 600;
+    transition: all 0.2s ease;
+}
+
+.stButton > button:hover,
+.stDownloadButton > button:hover {
+    background: #917CEC;
+    color: white !important;
+    box-shadow: 0 4px 20px #7965D540;
+    transform: translateY(-2px);
+}
+
+/* Bannière d'accueil */
+.hero {
+    background: linear-gradient(135deg, #172236, #30265F);
+    padding: 40px;
+    border-radius: 20px;
+    border: 1px solid #403663;
+    margin-bottom: 25px;
+}
+
+.hero h1 {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+.hero p {
+    color: #BFCBDE;
+    font-size: 17px;
+    line-height: 1.7;
+}
+
+/* Cartes des émotions */
+.emotion-card {
+    background: #172236;
+    border: 1px solid #34445C;
+    border-radius: 15px;
+    padding: 22px;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+/* Résultat de prédiction */
+.result-card {
+    text-align: center;
+    padding: 35px;
+    background: #172236;
+    border-radius: 20px;
+    margin-top: 20px;
+}
+
+.result-emoji {
+    font-size: 65px;
+}
+
+.result-name {
+    font-size: 35px;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+/* Séparateurs */
+hr {
+    border-color: #293850 !important;
+}
+
+/* Pied de page */
+.footer {
+    text-align: center;
+    color: #8291AA;
+    font-size: 13px;
+    padding: 20px;
+}
